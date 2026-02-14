@@ -1,0 +1,9 @@
+[project]
+name = "polymarket-obvious-no-scanner"
+version = "0.1.0"
+description = "Screen Polymarket for long-horizon BUY NO candidates using Deribit-implied touch probabilities (rough)."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31.0"]
+
+[tool.uv]
+package = false
